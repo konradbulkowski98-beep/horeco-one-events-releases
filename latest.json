@@ -1,11 +1,11 @@
 ﻿{
     "version":  "0.1.4",
     "notes":  "Pierwsze produkcyjne wydanie Horeco One Events z bezpiecznymi zdalnymi aktualizacjami.",
-    "pub_date":  "2026-08-03T12:16:40Z",
+    "pub_date":  "2026-08-03T12:21:01Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "url":  "https://github.com/konradbulkowski98-beep/horeco-one-events-releases/releases/download/v0.1.4/Horeco.One.Events_0.1.4_x64-setup.exe",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWE9kN0cvWGNTSkNDRXdIWTZOOURZZUN6R0orNTFMRHFXallxQUpXeXgrb2NUNmxKVVZZUlFFMm5hNjZsVSt4Qitrd2Yra3ZzYWNWNlZ5ZHBhUS8vaHhDRXp3ajZKVWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NzU5MzYyCWZpbGU6SG9yZWNvIE9uZSBFdmVudHNfMC4xLjRfeDY0LXNldHVwLmV4ZQpWSWloY3YwMGYrdVpqN1lCVGpFaFRFU29CQWhYRXZnSDdxR1NXZTVLdGFuanIrMmlEdndxV0VPcE5xRmpqWmZuL05SOG9pbUlPNzVsTFMzLzBodWRCdz09Cg=="
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWE9kN0cvWGNTSk5kNnlJTWIvRXJ0cDNLU2Nudk9YNy9SRGpmWmNuSkZaTTMrYWZWZEhvSUxCWUM3NWdHV1d2M3pKdm5OcWc3c1NBbEQ3R3FIM2FpVEhPaEFLMVZna0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg1NzU5NjQyCWZpbGU6SG9yZWNvIE9uZSBFdmVudHNfMC4xLjRfeDY0LXNldHVwLmV4ZQo0RXpwbG4zd2drR3dLZWc1eGxta081Y2Jub1locmhvYUVTZ1phcCtRSmtIZkZOd2UweDlGYW9qcXhmRmNPK3ZGWWo3UDZZc3FUclUrZHp6MHBKVDVDUT09Cg=="
                                          }
                   }
 }
